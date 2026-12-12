@@ -1,0 +1,13 @@
+name: Build
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  container:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build development environment image
+        run: docker build --file infrastructure/Dockerfile --tag sdn-capstone:ci .

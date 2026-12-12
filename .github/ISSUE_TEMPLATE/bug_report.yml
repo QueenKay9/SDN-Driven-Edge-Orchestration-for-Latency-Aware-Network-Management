@@ -1,0 +1,26 @@
+name: Bug report
+description: Report a reproducible defect in the project
+title: "[bug]: "
+labels:
+  - bug
+body:
+  - type: textarea
+    id: observed
+    attributes:
+      label: What happened?
+      description: Include the exact command and relevant output.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Mininet, OVS, and controller versions, if applicable.
+    validations:
+      required: false
